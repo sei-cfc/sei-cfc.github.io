@@ -11,7 +11,7 @@ valor estimado de R$ 48.000,00. A via é a **dispensa eletrônica** (Dispensa Co
 
 !!! info "Antes de começar"
     Instale a extensão da sua área ([Instalar e atualizar](instalar.md)). Para ligá-la ao PCA, gere o seu token em
-    **Meu perfil**, no PCA. Depois, no SEI, abra o detalhe do selo e use **Ligar ao PCA…** e **Testar e guardar**.
+    **Meu perfil**, no PCA. Depois, no SEI, clique no ícone **Etapa** e use **Ligar ao PCA…** e **Testar e guardar**.
     Faça isso uma vez só.
 
 ---
@@ -54,14 +54,15 @@ processo novo e quanto tempo levou.
 !!! note "Também dá para começar pelo SEI"
     No Controle de Processos, o botão **Iniciar processo** faz o mesmo. Use **Buscar no PCA** para trazer o item.
 
-### 4. O selo e o roteiro
+### 4. Os ícones e o roteiro
 
-Abra o processo. No alto da árvore aparece o **selo**, com a etapa da contratação e o **roteiro da instrução**: as
-peças na ordem, o que está pronto e o que falta. Uma peça interna só conta como pronta depois de assinada; um documento
-externo, quando tem o arquivo. A próxima peça aparece com o botão **Preencher**.
+Abra o processo. Na barra de ícones do SEI aparecem os ícones do SEI CFC. O ícone **Etapa** abre o painel com a etapa
+da contratação e o **roteiro da instrução**: as peças na ordem, o que está pronto e o que falta. Uma peça interna só conta como pronta depois de assinada; um documento
+externo, quando tem o arquivo. A próxima peça aparece com o botão **Preencher**, que também fica na barra, como o ícone
+**Preencher próxima peça**.
 
 !!! example "Espaço para print"
-    Selo do SEI CFC com o roteiro aberto.
+    Barra de ícones do SEI CFC com o painel da etapa aberto.
 
 ### 5. O DFD
 
@@ -107,7 +108,7 @@ O **mapa de riscos**, quando a contratação pede, também é feito no Compras.g
 
 ### 10. Verificar antes de enviar
 
-Antes do envio, clique em **Verificar antes de enviar** no selo (ou em **Verificar**, na linha do roteiro). Uma aba
+Antes do envio, clique no ícone **Verificar antes de enviar** (ou em **Verificar**, na linha do roteiro, no painel da etapa). Uma aba
 própria confere a instrução pelos critérios do DVI da Gelic, em dois modos à sua escolha: **sem IA**, só a presença dos
 requisitos, sem juízo sobre o conteúdo; ou **com IA**, que julga o conteúdo de cada item. Cada pendência se corrige
 nos autos ou se justifica. Com tudo atendido ou justificado, grave o **Checklist de Conformidade** no processo (até o
@@ -139,14 +140,14 @@ acompanhamento do item em dia.
 
 ### 13. Análise e pendências
 
-Abra o processo. O selo mostra a etapa e o próximo passo.
+Abra o processo. O ícone **Etapa** mostra a etapa; o painel dele, o próximo passo.
 
 - **Pendências** lista, sem IA, o que falta ou está fora de ordem: peça ausente, documento sem assinatura, cronologia
   invertida.
 - **Analisar** pede ao agente de IA a análise do conteúdo, pelos critérios da Gelic.
 
 !!! example "Espaço para print"
-    Selo da Gelic com o detalhe aberto.
+    Barra de ícones da Gelic com o painel da etapa aberto.
 
 ### 14. O DVI
 
@@ -189,10 +190,10 @@ saem dos autos: a contratada, o objeto, o valor e a vigência. Revise a prévia 
 ### 19. Assinatura
 
 O contrato é assinado no SEI pela autoridade do CFC e pela contratada, como usuária externa. Depois das assinaturas, o
-selo mostra a etapa seguinte, que é pedir o empenho, e o PCA recebe a atualização do item.
+ícone **Etapa** mostra a etapa seguinte, que é pedir o empenho, e o PCA recebe a atualização do item.
 
 !!! example "Espaço para print"
-    Selo com o contrato assinado.
+    Painel da etapa com o contrato assinado.
 
 ---
 

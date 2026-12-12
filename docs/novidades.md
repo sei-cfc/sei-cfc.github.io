@@ -1,5 +1,17 @@
 # Novidades
 
+## 3.9.8.32 — 11/12/2026 {#v3-9-8-32}
+
+**Os ícones da extensão vão para a barra de ícones do SEI.** O selo sai do alto da árvore, que fica livre. As ações
+viram ícones ao lado dos do SEI: **Etapa**, **Gerar documento**, **Verificar antes de enviar** e **Preencher próxima
+peça** no SEI CFC; **Etapa**, **Analisar**, **Pendências** e **Gerar documento** no SEI CFC Gelic.
+
+- Passe o mouse no ícone **Etapa** para ver a etapa e, no SEI CFC, quantas peças obrigatórias estão prontas.
+- O clique no ícone **Etapa** abre o painel com o próximo passo, o roteiro da instrução, os motivos da etapa, os
+  documentos reconhecidos, o PCA e a IA. Esc ou um clique fora fecham.
+- O **✓** ou o **✗** do vínculo com o PCA fica no canto do ícone **Etapa**.
+- Depois de uma atualização, um ponto laranja no ícone **Etapa** avisa das novidades.
+
 ## 3.9.8.31 — 11/12/2026 {#v3-9-8-31}
 
 Base atualizada para o **SEI Pro 3.9.8** (atualização automática). Nas extensões do CFC, nada muda além da base.

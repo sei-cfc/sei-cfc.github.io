@@ -32,6 +32,6 @@ Extensões do Conselho Federal de Contabilidade para o SEI. Funcionam só no SEI
 ## Feitas sobre o SEI Pro
 
 As duas extensões são construídas sobre o [SEI Pro](https://seipro.app), extensão livre (AGPL-3.0) com dezenas de
-funções para o SEI. O que o SEI Pro oferece continua disponível; as funções do CFC aparecem com o selo do CFC.
+funções para o SEI. O que o SEI Pro oferece continua disponível; as funções do CFC aparecem como ícones na barra de ícones do processo.
 
 [Instalar](instalar.md){ .md-button .md-button--primary } [Novidades](novidades.md){ .md-button }

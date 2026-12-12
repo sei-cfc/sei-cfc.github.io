@@ -8,18 +8,25 @@ Para as unidades demandantes: quem pede a contratação e monta a instrução do
 ## Primeiros passos
 
 1. [Instale a extensão](instalar.md).
-2. Abra um processo no SEI do CFC. O selo aparece no alto da árvore, com a etapa da contratação e o roteiro das peças.
-3. Para ligar ao PCA: no PCA, gere o seu token em **Meu perfil**. No SEI, abra um processo e clique no selo (a caixa
-   com o símbolo do CFC e a setinha ▾, acima da árvore). No fim da parte que abre, clique em **Ligar ao PCA…**, cole o
-   token em **Token pessoal** e use **Testar e guardar**. Outro caminho: no PCA, o **Iniciar processo** da ficha do item
+2. Abra um processo no SEI do CFC. Os ícones da extensão aparecem na barra de ícones do SEI. Passe o mouse no ícone
+   **Etapa** para ver a etapa da contratação e quantas peças estão prontas; clique nele para abrir o painel com o roteiro.
+3. Para ligar ao PCA: no PCA, gere o seu token em **Meu perfil**. No SEI, abra um processo e clique no ícone **Etapa**. No
+   painel que abre, clique em **Ligar ao PCA…**, cole o token em **Token pessoal** e use **Testar e guardar**. Outro caminho: no PCA, o **Iniciar processo** da ficha do item
    abre essa mesma tela enquanto a extensão não tem o token.
 
-Ligado ao PCA, o selo mostra se o número do processo está vinculado a um item do PCA: **✓** verde com o item e a
-situação dele, ou **✗** âmbar quando não há item vinculado.
+Ligado ao PCA, o ícone **Etapa** mostra se o número do processo está vinculado a um item do PCA: **✓** verde no canto
+do ícone, ou **✗** âmbar quando não há item vinculado. O painel traz o item e a situação dele.
 
-## O selo e o roteiro da instrução
+## Os ícones e o roteiro da instrução
 
-O selo mostra as peças da instrução, na ordem, e o que já está pronto. Peça interna só conta assinada; documento
+Os ícones do SEI CFC, na barra de ícones do processo:
+
+- **Etapa:** a etapa da contratação e o roteiro da instrução. O clique abre o painel; Esc ou um clique fora fecham.
+- **Gerar documento:** a lista das peças com formulário.
+- **Verificar antes de enviar:** a verificação prévia, numa aba.
+- **Preencher próxima peça:** aparece quando a próxima peça do roteiro tem formulário.
+
+O painel da etapa mostra as peças da instrução, na ordem, e o que já está pronto. Peça interna só conta assinada; documento
 externo, quando tem arquivo. A próxima peça aparece com **Preencher**, que abre o formulário dela.
 
 - **Gerar documento** lista as peças com formulário.
@@ -69,8 +76,8 @@ pronto e não volta. A verificação é **opcional**, e a IA também: há dois m
 | **Verificar sem IA** | Confere só a **presença** dos requisitos: peças da etapa, assinaturas, ordem das datas, número do processo, documentos citados, valores e validades. Não faz juízo sobre o conteúdo. | Nenhum |
 | **Verificar com IA** | O modelo de IA **julga o conteúdo** de cada item do checklist da Gelic e diz o que corrigir. | O da sua chave de IA |
 
-1. No selo, clique em **Verificar antes de enviar**. Quando a próxima peça do roteiro é o Checklist de Conformidade, o
-   botão **Verificar** também aparece na linha do roteiro. A verificação abre numa aba própria.
+1. Na barra de ícones, clique em **Verificar antes de enviar**. Quando a próxima peça do roteiro é o Checklist de Conformidade, o
+   botão **Verificar** também aparece no painel da etapa, na linha do roteiro. A verificação abre numa aba própria.
 2. Clique em **Verificar sem IA** ou em **Verificar com IA**. Cada item pendente aparece com o documento (nº SEI) e, com
    IA, o que foi encontrado e **o que corrigir**.
 3. Para cada pendência, faça uma de duas coisas:
@@ -97,7 +104,7 @@ A IA usa a chave de cada pessoa (veja **Configurar a IA**, abaixo), e o gasto ap
 A IA é opcional no SEI CFC: a verificação sem IA e os formulários funcionam sem ela. Com ela, a verificação julga o
 conteúdo e os formulários preenchem o que falta.
 
-O selo mostra a linha **IA (opcional)**, com o serviço, a data do teste e o limite de gasto. **Configurar** (ou
+O painel da etapa mostra a linha **IA (opcional)**, com o serviço, a data do teste e o limite de gasto. **Configurar** (ou
 **Trocar**) abre a página **Configurar a IA**, que também abre pelo botão das janelas das peças e da verificação. Nela,
 o **OpenRouter** e a **Anthropic** aparecem lado a lado, cada um com o passo a passo. Escolha um dos dois.
 
